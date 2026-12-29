@@ -1,1 +1,1 @@
-# ly-luan-nha-nuoc-va-phap-l-a
+# ly-luan-nha-nuoc-va-phap-luat
